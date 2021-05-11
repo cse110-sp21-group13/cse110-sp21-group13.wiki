@@ -5,7 +5,7 @@
 What works:
 -	**Linting and Code Style Enforcement (ESLint)**\
     In the CI pipeline, ESLint is installed and configured using the Google style guidelines for JavaScript. On pushes and pull requests to the repository, the “lint” job is started in the Node.js CI workflow. This job installs the modules of the project and then runs eslint on all files with JavaScript related file extensions. If there are no errors found after the command is run, the lint job exits without error and the job completes successfully. However, if style errors exist in the files, the command will exit with errors recommending fixes and fails the job.
-- **Unit testing**\
+- **Unit testing (Jest)**\
     Unit testing has been implemented for each pull request through the use of Jest. The “test” job in the workflow begins by installing the project modules. After this step is complete, the test script is run which executes the Jest command. Each of the unit tests defined in the \_\_test\_\_ directory is run and recorded. If all tests pass, the “test” job complete successfully. If any of the tests fails, the test is logged in the workflow and the job does not pass.
 -	**Documentation generation (JSDocs)**\
     A GitHub action implements JSDocs to automatically create human readable documentation for the source files. This workflow runs in parallel with the workflow for unit testing and linting. It starts to run on pushes and pull requests to the main branch, running on all relevant JavaScript source files. Once done, it outputs the newly created documentation files to an output folder that can be viewed.
