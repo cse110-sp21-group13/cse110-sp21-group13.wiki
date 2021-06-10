@@ -1,4 +1,4 @@
-![Our logo](./branding/13bullet_logo.png)
+![Our logo](https://github.com/cse110-sp21-group13/cse110-sp21-group13/blob/main/admin/branding/13bullet_logo.png)
 # 13ullet's Team Page
 
 ## Team Members
