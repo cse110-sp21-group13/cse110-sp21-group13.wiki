@@ -1,7 +1,28 @@
 # Phase 1
-![Diagram](./images/pipeline-phase1.drawio.png)
+![Diagram](./images/phase1.png)
 
-## Status
+## Status (Final)
+### Changes made since second checkpoint
+- JSDocs automatically generate documentation is pushed to a second repository that is hosted through GitHub pages. This allows for the documentation to be updated with every pull request, and accessed remotely.
+- Codacy is able to analyze the quality of the code base correctly as well as the testing coverage of all files. This information can be accessed through the codacy website and the information is updated after every pull request and push to main.
+- Unit tests and end-to-end tests have been created to cover many of the core project files through jest and jest+puppeteer.
+- A coverage report from jest unit tests is now included.
+- Various pipeline issues have been fixed, meaning that it more stable and less likely to terminate properly.
+  - An example of an issue that was fixed was that some unit test did not terminate the express server properly, resulting in an indefinite runtime. This has been fixed by adding a timeout and force closing the server if it does not terminate properly in time.
+
+## Status (Checkpoint 2)
+### Changes made since first checkpoint
+- Implemented Jest and Jest+Puppeteer frameworks for unit testing and e2e testing.\
+  Following the steps in Lab 8, jest and jest+puppeteer have been added so that unit tests and end-to-end tests can be created.
+- Fixed issues with the Codacy coverage report \
+  Codacy now properly outputs the coverage report for code quality.
+- Commit JSDoc documentation to the branch after created \
+  The documentation for JSDoc used to be created, but was not added to the repository. It is now committed to the branch of the pull request once the job is run.
+- Configured Jest to output coverage report to see how much of the codebase is covered. \
+  Jest now outputs a coverage report that indicates which parts of the code are covered under a unit test. This information is visible in the terminal of the github action.
+
+
+## Status (Checkpoint 1)
 What works:
 -	**Linting and Code Style Enforcement (ESLint)**\
     In the CI pipeline, ESLint is installed and configured using the Google style guidelines for JavaScript. On pushes and pull requests to the repository, the “lint” job is started in the Node.js CI workflow. This job installs the modules of the project and then runs eslint on all files with JavaScript related file extensions. If there are no errors found after the command is run, the lint job exits without error and the job completes successfully. However, if style errors exist in the files, the command will exit with errors recommending fixes and fails the job.
