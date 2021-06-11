@@ -1,6 +1,9 @@
 ![Our logo](https://github.com/cse110-sp21-group13/cse110-sp21-group13/blob/main/admin/branding/13bullet_logo.png)
 # 13ullet's Team Page
 
+## Our Backstory
+Our initial idea for our branding, specifically our logo, started with just a very simple thought: cats are cool. Many other animals are items are also cool, but our team originally had 9 people, which fit perfectly with the saying that a cat has nine lives. It's a simple concept and an easygoing animal, which aligns with our bullet journal philosophy to keep things simple and organized. When it came to a team name, we realized that the number 13 looks like the letter B if spaced together. Since our team number is 13 and we were doing a ***B***ullet journal, what better opportunity is there to incorporate that in? Team 13ullet not only has our team number; it's exactly fitting to our bullet journal project. We see this as a clever way to incorporate some personality and meaning into our project.
+
 ## Team Members
 
 #### Ethan Reiter
