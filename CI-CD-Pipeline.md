@@ -1,6 +1,6 @@
 # Phase 1
 ![Diagram](./images/pipeline-phase1.drawio.png)
-[Video](https://youtu.be/xJ6MC_Im4WE)
+
 ## Status
 What works:
 -	**Linting and Code Style Enforcement (ESLint)**\
@@ -27,3 +27,5 @@ What doesn’t work
     The intention for automatic storyboard tags is have labels representing each column of the storyboard that are automatically added to issues as they are dragged between different states/columns. This allows for consistent documentation and categorization of labels through the storyboarding and sprint process. This has not yet been implemented into the CI/CD pipeline and does not work.
 
 ## Video
+
+[Video](https://youtu.be/xJ6MC_Im4WE)
