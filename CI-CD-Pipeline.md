@@ -1,6 +1,6 @@
 # Phase 1
 ![Diagram](./images/pipeline-phase1.drawio.png)
-
+[Video](https://youtu.be/xJ6MC_Im4WE)
 ## Status
 What works:
 -	**Linting and Code Style Enforcement (ESLint)**\
